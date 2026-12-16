@@ -1,0 +1,17 @@
+# dependencies (dev-only test tooling)
+node_modules/
+
+# logs & caches
+*.log
+.npm/
+.cache/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# test artifacts
+coverage/
+*.tgz

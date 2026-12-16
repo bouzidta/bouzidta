@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="NINURTA KNOWLEDGE ATLAS — autonomous research & knowledge intelligence platform. Explore everything. Verify claims. Preserve context. Separate evidence from interpretation.">
+  <meta name="theme-color" content="#100e0b">
+  <title>NINURTA KNOWLEDGE ATLAS · أطلس النورا المعرفي</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23100e0b'/%3E%3Ccircle cx='32' cy='32' r='18' fill='none' stroke='%23c9a227' stroke-width='3'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23c9a227'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button id="menu-toggle" class="icon-btn" aria-label="القائمة / Menu" title="Menu">☰</button>
+      <a class="brand" href="#/dashboard">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" width="34" height="34"><circle cx="20" cy="20" r="14" fill="none" stroke="#c9a227" stroke-width="2.2"/><circle cx="20" cy="20" r="5" fill="#c9a227"/><circle cx="20" cy="4.5" r="2.2" fill="#b08d57"/><circle cx="33.5" cy="27" r="2.2" fill="#b08d57"/><circle cx="6.5" cy="27" r="2.2" fill="#b08d57"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong id="brand-name">أطلس النورا المعرفي</strong>
+          <small id="brand-tag">استكشف كل شيء · تحقّق من الادعاءات · حافظ على السياق · افصل الدليل عن التأويل</small>
+        </span>
+      </a>
+
+      <div class="search-wrap">
+        <input id="global-search" type="search" autocomplete="off" spellcheck="false" placeholder="ابحث في المواضيع والمفاهيم والمراجع…">
+        <div id="search-results" class="search-results" hidden></div>
+      </div>
+
+      <button id="lang-toggle" class="lang-btn" title="Language">EN</button>
+    </header>
+
+    <div class="shell">
+      <nav id="main-nav" class="sidebar" aria-label="التنقل الرئيسي"></nav>
+      <div class="nav-scrim" id="nav-scrim"></div>
+      <main id="main-content" class="content" tabindex="-1"></main>
+    </div>
+
+    <footer class="footer">
+      <span>NINURTA KNOWLEDGE ATLAS · v1.0</span>
+      <span class="footer-rule">Explore everything · Verify claims · Preserve context · Separate evidence from interpretation</span>
+    </footer>
+  </div>
+
+  <div id="toast-host" class="toast-host" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+  <noscript><div style="padding:2rem;color:#e8e2d6;background:#100e0b">This application requires JavaScript. / يتطلب هذا التطبيق تفعيل الجافاسكريبت.</div></noscript>
+</body>
+</html>
